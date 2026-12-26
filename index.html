@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nearly — find what's near you</title>
+    <meta name="description" content="Nearly turns your phone into a warm/cold pointer for nearby Bluetooth things, and scans for unwanted trackers following you. Free, on-device, no account." />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css?v=white-nav" />
+  </head>
+  <body>
+    <header class="nav">
+      <div class="wrap nav-inner">
+        <a class="brand" href="#top">
+          <img src="./favicon.svg" alt="" />
+          Nearly
+        </a>
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+        <nav class="nav-links" id="nav-links">
+          <a href="#how">How it works</a>
+          <a href="#product">Product</a>
+          <a href="#safety">Anti-tracking</a>
+          <a href="#details">Details</a>
+          <a href="./privacy.html">Privacy</a>
+          <a href="#maker">Maker</a>
+          <a class="btn btn-dark" href="https://drive.google.com/file/d/1ODGDug7mcX6HjZkWcueUqf84xQhTB8jp/view?usp=sharing" target="_blank" rel="noopener noreferrer">Download Android</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="wrap hero" id="product">
+        <div>
+          <div class="kicker">Bluetooth finder · on-device</div>
+          <h1>Walk straight to the thing you lost.</h1>
+          <p class="lede">
+            Nearly turns your phone into a warm/cold pointer for nearby Bluetooth things —
+            keys, earbuds, a watch, a bag tag. The same scan runs in reverse to catch a tracker
+            that should not be travelling with you.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-orange" href="https://drive.google.com/file/d/1ODGDug7mcX6HjZkWcueUqf84xQhTB8jp/view?usp=sharing" target="_blank" rel="noopener noreferrer">Download for Android</a>
+            <a class="btn btn-ghost" href="#how">See how it works</a>
+          </div>
+          <div class="hero-meta">
+            <span><strong>Free</strong> · no account</span>
+            <span><strong>v1.12.0</strong> · package fyi.nearly</span>
+            <span><strong>On-device</strong> · no analytics</span>
+          </div>
+        </div>
+        <div class="stage">
+          <div class="rings" aria-hidden="true"></div>
+          <div class="phone">
+            <img id="hero-shot" src="./assets/shots/nearby.png" alt="Nearly nearby device list" />
+          </div>
+          <div class="float-card">
+            <b>5 nearby</b>
+            <span>Tap a device. Follow the signal.</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="wrap section" id="how">
+        <h2>Three moves. Then you’re on it.</h2>
+        <p class="section-lead">
+          A Bluetooth radio tells you how strong a signal is, not which way to walk.
+          Nearly uses your body as a shield, then guides every step.
+        </p>
+        <div class="steps">
+          <article class="step">
+            <div class="num">01 · CALIBRATE</div>
+            <h3>Hold it to your chest</h3>
+            <p>Your torso absorbs part of the 2.4 GHz signal, so the reading is strongest when the target is in front of you.</p>
+          </article>
+          <article class="step">
+            <div class="num">02 · SWEEP</div>
+            <h3>Turn until it’s warmer</h3>
+            <p>Rotate slowly. The radar, arrow, and copy stay in sync: turn slowly, keep going, or turn back.</p>
+          </article>
+          <article class="step">
+            <div class="num">03 · PINPOINT</div>
+            <h3>Close the last metre</h3>
+            <p>Up close, Nearly drops the guesswork and says you’re right on top of it. Then it celebrates the find.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="wrap section">
+        <div class="split">
+          <div>
+            <h2>A finder that knows the room.</h2>
+            <p class="section-lead">
+              Motion sensors, compass, and signal history build a heads-up radar.
+              You stay in the centre. The warmest zone is where the thing is.
+            </p>
+            <p class="section-lead">Tap any screenshot to bring it into the hero.</p>
+          </div>
+          <div class="gallery">
+            <button class="shot" type="button" data-shot="./assets/shots/nearby.png" data-alt="Nearly nearby list">
+              <img src="./assets/shots/nearby.png" alt="Nearby list" />
+              <span>Nearby list</span>
+            </button>
+            <button class="shot" type="button" data-shot="./assets/shots/radar.png" data-alt="Nearly radar while tracking">
+              <img src="./assets/shots/radar.png" alt="Tracking radar" />
+              <span>Warm/cold radar</span>
+            </button>
+            <button class="shot" type="button" data-shot="./assets/shots/found.png" data-alt="Nearly found confirmation">
+              <img src="./assets/shots/found.png" alt="Right here confirmation" />
+              <span>Right here</span>
+            </button>
+            <button class="shot" type="button" data-shot="./assets/shots/detail.png" data-alt="Nearly device details">
+              <img src="./assets/shots/detail.png" alt="Device details" />
+              <span>Device panel</span>
+            </button>
+            <button class="shot" type="button" data-shot="./assets/shots/safety.png" data-alt="Nearly anti-tracking scan">
+              <img src="./assets/shots/safety.png" alt="Anti-tracking scan" />
+              <span>Tracker scan</span>
+            </button>
+            <button class="shot" type="button" data-shot="./assets/shots/dark.png" data-alt="Nearly dark mode">
+              <img src="./assets/shots/dark.png" alt="Dark mode" />
+              <span>Dark mode</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="wrap section">
+        <h2>Built for the last stretch.</h2>
+        <p class="section-lead">Nearly is not a cloud map. It finds things already in Bluetooth range and walks you the rest of the way.</p>
+        <div class="features">
+          <article class="feature">
+            <h3>Know the device</h3>
+            <p>Open a panel for live signal, rotating-ID history, and “Identify this device” to read maker and model.</p>
+          </article>
+          <article class="feature">
+            <h3>Names that stick</h3>
+            <p>Rename a tag once. Nearly follows that name even when the Bluetooth address rotates.</p>
+          </article>
+          <article class="feature">
+            <h3>Watch a device</h3>
+            <p>Pin a suspected tracker or a favourite. Nearly keeps re-finding it and can ping you when it is nearby.</p>
+          </article>
+          <article class="feature">
+            <h3>Left-behind alerts</h3>
+            <p>Tether keys, a bag, or earbuds. Nearly buzzes when they slip out of range, and again when they return.</p>
+          </article>
+          <article class="feature">
+            <h3>Sound and haptics</h3>
+            <p>Optional tone and vibration quicken as you close in. Each can be turned off on its own.</p>
+          </article>
+          <article class="feature">
+            <h3>Light or dark</h3>
+            <p>The phone app is black and white, and follows light, dark, or system appearance.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="wrap section" id="safety">
+        <div class="split">
+          <div class="phone">
+            <img src="./assets/shots/safety.png" alt="Nearly warning about an unknown Find My tracker nearby" />
+          </div>
+          <div>
+            <h2>Is something tracking you?</h2>
+            <p class="section-lead">
+              Nearly watches the same advertisements for an AirTag, Tile, SmartTag, or other beacon
+              travelling with you. A tracker that rotates its ID still gives itself away by reappearing
+              at the same close range.
+            </p>
+            <div class="features" style="grid-template-columns: 1fr;">
+              <article class="feature">
+                <h3>Find it, don’t just flag it</h3>
+                <p>Every warning is actionable. Tap Find it and Nearly walks you to the tag.</p>
+              </article>
+              <article class="feature">
+                <h3>Background watch</h3>
+                <p>Off, a battery-friendly interval, or a continuous scan. Sensitivity can be Relaxed, Balanced, or Strict.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="wrap section" id="details">
+        <h2>The details.</h2>
+        <p class="section-lead">What Nearly is, what it needs, and where it stops.</p>
+        <div class="details">
+          <div class="spec">
+            <h3>Nearly 1.12.0</h3>
+            <dl>
+              <div><dt>App</dt><dd>Android phone app, package <strong>fyi.nearly</strong></dd></div>
+              <div><dt>Finds</dt><dd>BLE devices already around you: tags, earbuds, watches, speakers, and similar advertisers</dd></div>
+              <div><dt>Range</dt><dd>Bluetooth range — a room, a floor, a parking lot. Not a GPS cloud tracker.</dd></div>
+              <div><dt>Guidance</dt><dd>Warm/cold radar, arrow, distance feel, optional sound and vibration</dd></div>
+              <div><dt>Safety</dt><dd>Unwanted tracker scan, rotating-ID correlation, background watch</dd></div>
+              <div><dt>Privacy</dt><dd>No accounts, ads, or analytics. Scans stay on the phone.</dd></div>
+              <div><dt>Location</dt><dd>Off by default. If enabled, coarse and on-device, only to count places a tracker follows you.</dd></div>
+              <div><dt>Install</dt><dd>Download <a href="https://drive.google.com/file/d/1ODGDug7mcX6HjZkWcueUqf84xQhTB8jp/view?usp=sharing" target="_blank" rel="noopener noreferrer" style="color:#fff">nearly.apk</a> from Google Drive. Allow Bluetooth and nearby-device permissions.</dd></div>
+            </dl>
+          </div>
+          <aside class="note">
+            <h3>Use it as a signal, not a guarantee.</h3>
+            <p>RSSI is noisy. Walls, bodies, and reflections can fool a reading. Nearly is an assistive heuristic for the last stretch.</p>
+            <p>Tracker detection can miss a real tag or flag a harmless device. Treat alerts as a prompt to check, not proof.</p>
+            <p>Nearly works when the thing is powered and advertising Bluetooth. A dead battery is invisible to it.</p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="wrap section">
+        <div class="privacy-band">
+          <div>
+            <h2>Private by design.</h2>
+            <p>No sign-in. No cloud history. Bluetooth scans and motion stay on the device. You can turn safety watching off at any time.</p>
+          </div>
+          <a class="btn btn-dark" href="./privacy.html">Read the privacy notes</a>
+        </div>
+      </section>
+
+      <section class="wrap section" id="maker">
+        <h2>Made by Srikant Pandey.</h2>
+        <p class="section-lead">Nearly is a personal project. Find the maker here.</p>
+        <div class="profile-links">
+          <a class="profile-card" href="https://srikantpandey.vercel.app" target="_blank" rel="noopener noreferrer">
+            <span>Portfolio</span>
+            <strong>srikantpandey.vercel.app</strong>
+          </a>
+          <a class="profile-card" href="https://github.com/deltacoder2603" target="_blank" rel="noopener noreferrer">
+            <span>GitHub</span>
+            <strong>github.com/deltacoder2603</strong>
+          </a>
+          <a class="profile-card" href="https://www.linkedin.com/in/srikant-pandey-b55935209" target="_blank" rel="noopener noreferrer">
+            <span>LinkedIn</span>
+            <strong>linkedin.com/in/srikant-pandey-b55935209</strong>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="wrap footer">
+      <span>Nearly · made by <a href="#maker">Srikant Pandey</a></span>
+      <span class="footer-links">
+        <a href="https://srikantpandey.vercel.app" target="_blank" rel="noopener noreferrer">Portfolio</a>
+        <a href="https://github.com/deltacoder2603" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/srikant-pandey-b55935209" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://drive.google.com/file/d/1ODGDug7mcX6HjZkWcueUqf84xQhTB8jp/view?usp=sharing" target="_blank" rel="noopener noreferrer">Download APK</a>
+        <a href="./privacy.html">Privacy</a>
+      </span>
+    </footer>
+    <script src="./script.js"></script>
+  </body>
+</html>
